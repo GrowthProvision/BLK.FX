@@ -518,3 +518,17 @@
 .svc-close-row .service-consultancy{margin-bottom:0}
 .svc-close-row .svc-close-cta{margin-bottom:2px}
 @media (max-width:820px){.svc-close-row{grid-template-columns:1fr;gap:24px}.svc-close-row .svc-close-cta{justify-self:start}}
+
+/* BLK.FX wordmark dot: orange site-wide (inline rule in each page head),
+   black where the text sits on an orange background so the dot stays visible */
+.featured-testimonial .blk-dot,
+.fee-compare article:last-child .blk-dot,
+.provider-disclosure .blk-dot,
+.newsletter .blk-dot,
+.newsletter-band .blk-dot,
+.support-strip:not(.svc-fxexp) .blk-dot,
+.ticker .blk-dot,
+.mega-menu aside .blk-dot,
+.indicative .blk-dot,
+.calc-cta .blk-dot,
+.complaints-checklist .blk-dot{color:var(--foreground) !important}
